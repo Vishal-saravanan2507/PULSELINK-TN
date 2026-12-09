@@ -1,0 +1,6 @@
+{
+  "name": "PulseLink — Tamil Nadu Blood Bank Redistribution Network",
+  "description": "Inter-blood-bank redistribution platform for Tamil Nadu to minimize blood wastage by matching expiring units with nearby shortages.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
